@@ -23,6 +23,19 @@ Je conçois et maintiens des applications web, mobiles et des APIs REST robustes
 | [mon_portfolio_avec_laravel](https://github.com/adama-traore-github/mon_portfolio_avec_laravel) | Laravel · TailwindCSS · PHPUnit | Portfolio bilingue FR/EN en production sur [adama-traore.me](https://adama-traore.me) (SEO JSON-LD, CSP, CI GitHub Actions). |
 | [event-ticketing-api](https://github.com/adama-traore-github/event-ticketing-api) | Node.js · Express · PostgreSQL · Stripe | API REST de billetterie : auth JWT/bcrypt, paiements Stripe, doc Swagger/OpenAPI et tests Jest/Supertest. |
 
+## Autres projets publics
+
+| Projet | Stack | Aperçu |
+| --- | --- | --- |
+| [platflorme_gestion_immobiliere](https://github.com/adama-traore-github/platflorme_gestion_immobiliere) | Laravel 11 · Blade · Tailwind | SaaS de gestion immobilière multi-rôles (biens, locataires, baux). |
+| [shopeasy](https://github.com/adama-traore-github/shopeasy) | Flutter · Dart · Provider | Application e-commerce mobile (catalogue, panier, thème clair/sombre, XOF). |
+| [love_match](https://github.com/adama-traore-github/love_match) | Java EE · WebSocket · PostgreSQL | Application web avec messagerie temps réel et build Maven/Tomcat. |
+| [EventApp](https://github.com/adama-traore-github/EventApp) | Java | Application de gestion d'événements en Java. |
+| [backend_nodes_js_gestion_de_tache](https://github.com/adama-traore-github/backend_nodes_js_gestion_de_tache) | Node.js | Backend API de gestion de tâches (associé au [frontend](https://github.com/adama-traore-github/frontend_du_projet_gestion_de_tache)). |
+| [Emission_et_destruction_des_tokens_fongibles](https://github.com/adama-traore-github/Emission_et_destruction_des_tokens_fongibles) | Solidity · Truffle · MetaMask | Smart contract d'émission et de destruction de tokens fongibles (Web3). |
+| [application_de_gestion_de_projet](https://github.com/adama-traore-github/application_de_gestion_de_projet) | Python · Django | Application web de gestion de projets et utilisateurs. |
+| [gestion_de_planing](https://github.com/adama-traore-github/gestion_de_planing) | Java | Application Java de gestion de planning. |
+
 ## Réalisations en production (dépôts privés / stores)
 
 - **Safrimat Immo** — Portail web ([safrimo.com](https://safrimo.com)) et app Android ([Google Play](https://play.google.com/store/apps/details?id=com.safrimat.safrimat_immo&hl=fr_CH&pli=1)) (Flutter & Supabase).
